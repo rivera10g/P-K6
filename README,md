@@ -1,0 +1,12 @@
+# K6 tests
+
+## roles
+k6 run tests/roles/smoke-get-roles.js
+k6 run tests/roles/load-get-roles.js
+
+## users
+k6 run tests/usuarios/smoke-get-usuarios.js
+k6 run tests/usuarios/load-get-usuarios.js
+
+## Usar otra URL base
+BASE_URL=http://localhost:3000 k6 run tests/smoke/roles-get.js
